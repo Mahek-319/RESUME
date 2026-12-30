@@ -107,42 +107,8 @@ SERVERPULSE is a practical Linux administration lab designed to demonstrate esse
 **Project Repository:** [SERVERPULSE](https://github.com/Mahek-319/SERVERPULSE)
 
 ---
-## 3 EduCloud – Cloud-Based Learning Management Platform
 
-## Technologies: AWS EC2, Ubuntu, Linux, Nginx, Frontend, Backend, Database
-
-Developed and worked with a cloud-based learning platform designed to provide structured learning resources for AWS, Linux & DevOps, and Python.
-
-Project Highlights:
-- Worked with a multi-tier application architecture consisting of frontend, backend and database components.
-- Explored application deployment on an AWS EC2 Ubuntu environment.
-- Configured Nginx for frontend web hosting.
-- Practised AWS networking concepts, including VPC, public and private subnets, routing and security groups.
-- Explored communication between application components.
-- Gained practical exposure to cloud-hosted application infrastructure and deployment workflows.
-Key Learning: AWS infrastructure, Linux server administration, Nginx configuration and multi-tier application architecture.
----
-
-### 4. ERPNext – Self-Hosted Application Deployment on AWS EC2
-
-**Technologies:** AWS EC2, Ubuntu, Docker, Docker Compose, ERPNext, Frappe, MariaDB, Redis
-
-Practised deploying a self-hosted ERPNext application stack on an AWS EC2 instance using Docker Compose.
-
-**Project Highlights:**
-- Prepared an Ubuntu-based EC2 environment.
-- Installed Docker and Docker Compose.
-- Configured ERPNext application services.
-- Worked with MariaDB and Redis containers.
-- Configured application port mapping.
-- Updated EC2 security group rules for web access.
-- Verified application availability through the browser.
-
-**Key Learning:** Multi-container application deployment, service connectivity, port mapping and cloud server configuration.
-
----
-
-### 5. Personal Portfolio Website – Dockerised Deployment
+### 3. Personal Portfolio Website – Dockerised Deployment
 
 **Technologies:** HTML, CSS, Docker, Nginx Alpine, AWS EC2, Git, GitHub, Docker Hub
 
@@ -163,7 +129,7 @@ Built and deployed a personal portfolio website to showcase technical skills and
 
 ---
 
-### 6. Nginx Web Hosting on AWS EC2
+### 4. Nginx Web Hosting on AWS EC2
 
 **Technologies:** AWS EC2, Ubuntu, Linux, Nginx
 
@@ -179,7 +145,7 @@ A practical web hosting exercise using an Ubuntu-based AWS EC2 instance.
 
 ---
 
-### 7. EduCloud – Cloud-Based Learning Platform
+### 5. EduCloud – Cloud-Based Learning Platform
 
 **Technologies:** AWS EC2, Linux/Ubuntu, Nginx, Frontend, Backend, Database
 
