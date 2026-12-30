@@ -185,7 +185,6 @@ Worked with a cloud-based learning platform containing structured learning conte
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahek-319&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Mahek-319&theme=tokyonight&hide_border=true)
 
