@@ -1,16 +1,15 @@
+ <escape>
 <div align="center">
 
-# Hi, I'm Mahek Gupta 👋
+# Mahek Gupta
 
-### Cloud & DevOps Engineer
+### Cloud & DevOps Engineer | Linux Administrator
 
-<p>
-  <img src="mahek-working-at-laptop.gif" alt="Mahek working at a laptop" width="560">
-</p>
+<img src="mahek-working-at-laptop.gif" alt="Mahek working at a laptop" width="560">
 
-**Building, Deploying & Learning Cloud Technologies**
+**Building, Deploying, Monitoring & Learning Cloud Technologies**
 
-Nagpur, Maharashtra, India
+📍 Nagpur, Maharashtra, India
 
 [![Email](https://img.shields.io/badge/Email-Contact-informational?style=flat&logo=gmail&logoColor=white)](mailto:guptamahek419@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/mahek-gupta-b834a8338)
@@ -23,100 +22,220 @@ Nagpur, Maharashtra, India
 
 ## 👩‍💻 About Me
 
-I am a **B.Tech graduate in Electronics & Telecommunications** from **Priyadarshini J. L. College of Engineering, Nagpur**. I am interested in Cloud Computing, Linux administration and DevOps practices, and I enjoy learning how applications are built, deployed and maintained in cloud environments.
+I am a **B.Tech graduate in Electronics & Telecommunications** from **Priyadarshini J. L. College of Engineering, Nagpur (2026)**.
 
-I have hands-on project experience with **AWS EC2, Ubuntu/Linux, Docker and Nginx**. My project work includes deploying a cloud-based learning platform, containerising my personal portfolio website, publishing a Docker image and hosting websites on an EC2 server.
+I am passionate about Cloud Computing, Linux System Administration and DevOps Engineering. I enjoy working with Linux servers, deploying applications, managing infrastructure and learning automation technologies.
 
-I am continuing to develop my skills in Infrastructure as Code, CI/CD automation, container orchestration and cloud operations.
+I have hands-on project experience working with:
+
+- AWS cloud infrastructure and EC2 deployments.
+- Linux server administration and troubleshooting.
+- Docker containerization and Docker Hub.
+- Nginx web server configuration and hosting.
+- Kubernetes cluster setup and management.
+- Git and GitHub version control.
+
+I believe in learning by building practical projects and continuously improving my technical skills.
 
 ## 🎓 Education
 
-**Bachelor of Technology – Electronics & Telecommunications**  
-Priyadarshini J. L. College of Engineering, Nagpur  
-Graduation year: **2026**
+**Bachelor of Technology – Electronics & Telecommunications**
+
+Priyadarshini J. L. College of Engineering, Nagpur
+
+Graduation Year: **2026**
 
 ## 🛠️ Technical Skills
 
 | Category | Technologies / Skills |
 |---|---|
-| **Cloud** | AWS EC2, S3, IAM, VPC, CloudFront |
-| **Containers & DevOps Tools** | Docker, Docker Hub, Git, GitHub |
-| **Linux & Web Hosting** | Linux, Ubuntu, Nginx, web server hosting |
-| **Networking Fundamentals** | VPC concepts, public and private subnets, routing, security groups |
-| **Web Technologies** | HTML5, CSS3 |
-| **Other Skills** | Power BI, Generative AI |
-
-### 📚 Currently Learning
-
-- Terraform and Infrastructure as Code fundamentals
-- CI/CD concepts and deployment workflows
-- Jenkins and GitHub Actions
-- Kubernetes fundamentals
-- Bash scripting
+| Cloud Computing | AWS EC2, S3, IAM, VPC, CloudFront |
+| Operating Systems | Linux, Ubuntu, Windows |
+| Linux Administration | User Management, Permissions, SSH, systemctl, journalctl |
+| Containerization | Docker, Docker Hub, Docker Compose |
+| Web Servers | Nginx |
+| Kubernetes | kubeadm, kubectl, containerd, Flannel |
+| Version Control | Git, GitHub |
+| Networking | TCP/IP, DNS, HTTP/HTTPS, Subnets, Routing, Security Groups |
+| Monitoring | AWS CloudWatch, Linux Resource Monitoring |
+| Programming / Web | HTML5, CSS3, JavaScript, Python, Node.js |
+| Database | PostgreSQL, MariaDB |
+| Other Tools | VS Code, Bash, Power BI |
 
 ## 🚀 Projects
 
-### 1. EduCloud – Cloud-Based Learning Platform
+### 1. CloudOps Dashboard – Cloud Infrastructure & DevOps Monitoring
 
-**Technologies:** AWS EC2, Linux/Ubuntu, Nginx, frontend/backend integration
+**Technologies:** AWS, EC2, Node.js, Express.js, React, PostgreSQL, Docker, Nginx, CloudWatch
 
-EduCloud is a cloud-based learning platform that brings structured learning content together, including learning paths for AWS, Linux & DevOps, and Python.
+A cloud operations dashboard developed to explore infrastructure visibility, deployment management and application monitoring.
 
-**Project work and learning:**
-- Worked with a platform containing frontend, backend and database components.
-- Used an Ubuntu-based EC2 environment as part of the application hosting setup.
-- Used Nginx to serve the frontend web application.
-- Practised AWS infrastructure and networking concepts such as VPCs, public/private subnets, routing and security groups.
-- Explored how application components communicate within a cloud-hosted setup.
+**Project Highlights:**
+- Developed a dashboard with Overview, Infrastructure, Deployment and Observability sections.
+- Integrated AWS EC2 read-only infrastructure information.
+- Implemented backend APIs using Node.js and Express.js.
+- Used PostgreSQL for application data.
+- Containerized frontend and backend using Docker.
+- Created Docker Compose deployment configuration.
+- Published application images to Docker Hub.
+- Integrated AWS CloudWatch metrics for infrastructure observability.
 
+**Project Repository:** [CloudOps Dashboard](https://github.com/Mahek-319/cloudops-dashboard)
 
+**Docker Hub:** [CloudOps Dashboard Images](https://hub.docker.com/r/mahek19/cloudops-dashboard)
 
-### 2. Personal Portfolio Website – Dockerised Deployment
+---
+
+### 2. SERVERPULSE – Linux Server Administration & Monitoring Lab
+
+**Technologies:** Ubuntu, Linux, Bash, Nginx, OpenSSH, systemctl, journalctl, Git, GitHub
+
+SERVERPULSE is a practical Linux administration lab designed to demonstrate essential Linux system administration, service management, security and troubleshooting skills.
+
+**Project Highlights:**
+- Practised Linux user and group management.
+- Configured file ownership and permissions.
+- Worked with SSH server configuration.
+- Managed Linux services using systemctl.
+- Analysed system logs using journalctl.
+- Configured Nginx for local website hosting.
+- Practised service troubleshooting and basic backup/recovery activities.
+- Created a web-based Linux administration dashboard.
+
+**Note:** Dashboard resource indicators are visual placeholders, not live-connected server metrics.
+
+**Project Repository:** [SERVERPULSE](https://github.com/Mahek-319/SERVERPULSE)
+
+---
+
+### 3. Kubernetes Cluster Administration Lab
+
+**Technologies:** AWS EC2, Ubuntu, Kubernetes, kubeadm, kubectl, containerd, Flannel
+
+A hands-on Kubernetes learning environment created to understand container orchestration and cluster administration.
+
+**Project Highlights:**
+- Prepared an Ubuntu-based Kubernetes control-plane environment.
+- Installed and configured containerd.
+- Installed Kubernetes components using kubeadm.
+- Configured Flannel Container Network Interface (CNI).
+- Verified Kubernetes node readiness.
+- Created and managed Nginx pods.
+- Created Kubernetes deployments.
+- Practised scaling deployments and managing replicas.
+- Explored ClusterIP and NodePort services.
+
+**Key Learning:** Kubernetes cluster setup, pod management, deployments, services and container orchestration.
+
+---
+
+### 4. ERPNext – Self-Hosted Application Deployment on AWS EC2
+
+**Technologies:** AWS EC2, Ubuntu, Docker, Docker Compose, ERPNext, Frappe, MariaDB, Redis
+
+Practised deploying a self-hosted ERPNext application stack on an AWS EC2 instance using Docker Compose.
+
+**Project Highlights:**
+- Prepared an Ubuntu-based EC2 environment.
+- Installed Docker and Docker Compose.
+- Configured ERPNext application services.
+- Worked with MariaDB and Redis containers.
+- Configured application port mapping.
+- Updated EC2 security group rules for web access.
+- Verified application availability through the browser.
+
+**Key Learning:** Multi-container application deployment, service connectivity, port mapping and cloud server configuration.
+
+---
+
+### 5. Personal Portfolio Website – Dockerised Deployment
 
 **Technologies:** HTML, CSS, Docker, Nginx Alpine, AWS EC2, Git, GitHub, Docker Hub
 
-Built a personal portfolio website to present my background, technical skills and cloud/DevOps projects.
+Built and deployed a personal portfolio website to showcase technical skills and projects.
 
-**Project work:**
-- Created the portfolio using HTML and CSS.
-- Wrote a Dockerfile using the `nginx:alpine` base image.
-- Copied the website files and image assets into the Nginx container image.
-- Built and tagged the Docker image and pushed it to Docker Hub.
-- Pulled and deployed the image on an Ubuntu-based AWS EC2 instance.
-- Mapped the container's web port and checked the Nginx response locally.
+**Project Highlights:**
+- Created a responsive portfolio website using HTML and CSS.
+- Created a Dockerfile using the nginx:alpine base image.
+- Built and tagged a Docker image.
+- Published the image to Docker Hub.
+- Pulled and deployed the image on Ubuntu EC2.
+- Configured container port mapping.
+- Verified Nginx web server availability.
 
-**Project links:**
+**Project Links:**
 - [GitHub Repository](https://github.com/Mahek-319/mahek-portfolio)
-- [Docker Hub Image – mahek19/mahek-portfolio](https://hub.docker.com/r/mahek19/mahek-portfolio)
+- [Docker Hub Image](https://hub.docker.com/r/mahek19/mahek-portfolio)
 
-### 3. Nginx Web Hosting on AWS EC2
+---
+
+### 6. Nginx Web Hosting on AWS EC2
 
 **Technologies:** AWS EC2, Ubuntu, Linux, Nginx
 
-Practised hosting a website on an Ubuntu EC2 instance using the Nginx web server.
+A practical web hosting exercise using an Ubuntu-based AWS EC2 instance.
 
-**Project work and learning:**
-- Worked with Linux commands and website files on an Ubuntu server.
-- Used Nginx to serve website content.
-- Reviewed HTTP access and EC2 security-group rules.
-- Practised service checks and basic connectivity troubleshooting.
+**Project Highlights:**
+- Configured an Ubuntu EC2 instance.
+- Worked with Linux commands and website files.
+- Installed and managed the Nginx web server.
+- Hosted static website content.
+- Reviewed EC2 security group rules.
+- Practised HTTP connectivity checks and troubleshooting.
 
-## ☁️ Cloud & DevOps Areas I’m Exploring
+---
 
-I am building my understanding of production-oriented cloud and DevOps practices, including:
+### 7. EduCloud – Cloud-Based Learning Platform
 
-- Infrastructure as Code using Terraform
-- CI/CD pipelines using GitHub Actions and Jenkins
-- Container orchestration with Kubernetes
-- AWS managed services and cloud networking
-- Application monitoring, centralised logs and alerting
-- Backup, restore and deployment rollback concepts
+**Technologies:** AWS EC2, Linux/Ubuntu, Nginx, Frontend, Backend, Database
 
-These are learning areas; my current hands-on project experience is centred on AWS EC2, Linux, Docker and Nginx.
+Worked with a cloud-based learning platform containing structured learning content for AWS, Linux & DevOps and Python.
+
+**Project Highlights:**
+- Explored frontend, backend and database components.
+- Worked with an Ubuntu-based EC2 hosting environment.
+- Used Nginx for frontend web serving.
+- Practised AWS networking concepts.
+- Explored communication between application components.
+
+---
+
+## 📚 Currently Learning
+
+- Terraform and Infrastructure as Code.
+- CI/CD pipelines and deployment automation.
+- Jenkins and GitHub Actions.
+- Advanced Kubernetes concepts.
+- Bash scripting and Linux automation.
+- AWS cloud operations and monitoring.
+- Server security and troubleshooting.
+
+## ☁️ Areas of Interest
+
+- Cloud Infrastructure Management
+- Linux System Administration
+- AWS Cloud Engineering
+- DevOps Engineering
+- Containerization and Orchestration
+- CI/CD Automation
+- Infrastructure Monitoring
+- Application Deployment and Troubleshooting
+
+## 📊 GitHub Profile
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahek-319&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahek-319&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Mahek-319&theme=tokyonight&hide_border=true)
+
+</div>
 
 ## 🤝 Connect With Me
 
-- **Email:** [guptamahek419@gmail.com](mailto:guptamahek419@gmail.com)
+- **Email:** guptamahek419@gmail.com
 - **LinkedIn:** [Mahek Gupta](https://www.linkedin.com/in/mahek-gupta-b834a8338)
 - **GitHub:** [Mahek-319](https://github.com/Mahek-319)
 - **Portfolio Project:** [mahek-portfolio](https://github.com/Mahek-319/mahek-portfolio)
@@ -125,8 +244,10 @@ These are learning areas; my current hands-on project experience is centred on A
 
 <div align="center">
 
-**Thanks for visiting my profile!**
+### Thanks for visiting my profile! 💜
 
-  learning. building. improving.
+**Learning. Building. Improving.**
 
+</div>
+</escape>
 </div>
