@@ -107,26 +107,20 @@ SERVERPULSE is a practical Linux administration lab designed to demonstrate esse
 **Project Repository:** [SERVERPULSE](https://github.com/Mahek-319/SERVERPULSE)
 
 ---
+## 3 EduCloud – Cloud-Based Learning Management Platform
 
-### 3. Kubernetes Cluster Administration Lab
+## Technologies: AWS EC2, Ubuntu, Linux, Nginx, Frontend, Backend, Database
 
-**Technologies:** AWS EC2, Ubuntu, Kubernetes, kubeadm, kubectl, containerd, Flannel
+Developed and worked with a cloud-based learning platform designed to provide structured learning resources for AWS, Linux & DevOps, and Python.
 
-A hands-on Kubernetes learning environment created to understand container orchestration and cluster administration.
-
-**Project Highlights:**
-- Prepared an Ubuntu-based Kubernetes control-plane environment.
-- Installed and configured containerd.
-- Installed Kubernetes components using kubeadm.
-- Configured Flannel Container Network Interface (CNI).
-- Verified Kubernetes node readiness.
-- Created and managed Nginx pods.
-- Created Kubernetes deployments.
-- Practised scaling deployments and managing replicas.
-- Explored ClusterIP and NodePort services.
-
-**Key Learning:** Kubernetes cluster setup, pod management, deployments, services and container orchestration.
-
+Project Highlights:
+- Worked with a multi-tier application architecture consisting of frontend, backend and database components.
+- Explored application deployment on an AWS EC2 Ubuntu environment.
+- Configured Nginx for frontend web hosting.
+- Practised AWS networking concepts, including VPC, public and private subnets, routing and security groups.
+- Explored communication between application components.
+- Gained practical exposure to cloud-hosted application infrastructure and deployment workflows.
+Key Learning: AWS infrastructure, Linux server administration, Nginx configuration and multi-tier application architecture.
 ---
 
 ### 4. ERPNext – Self-Hosted Application Deployment on AWS EC2
@@ -227,8 +221,6 @@ Worked with a cloud-based learning platform containing structured learning conte
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahek-319&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahek-319&layout=compact&theme=tokyonight&hide_border=true)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=Mahek-319&theme=tokyonight&hide_border=true)
 
 </div>
@@ -244,7 +236,7 @@ Worked with a cloud-based learning platform containing structured learning conte
 
 <div align="center">
 
-### Thanks for visiting my profile! 💜
+### Thanks for visiting my profile! 
 
 **Learning. Building. Improving.**
 
